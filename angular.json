@@ -79,6 +79,7 @@
           "options": {
             "baseHref": "/accirepp/",
             "browserTarget": "accirepp:build:production",
+            "dir": "dist/accirepp",
             "repo": "https://github.com/2401326-lgtm/accirepp.git",
             "name": "2401326-lgtm",
             "email": "2401326-lgtm@users.noreply.github.com"
