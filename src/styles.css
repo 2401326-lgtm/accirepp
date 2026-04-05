@@ -1,0 +1,29 @@
+/* You can add global styles to this file, and also import other style files */
+
+:root{
+	/* Light-blue page background and readable typography */
+	--bg-start: #eaf4ff; /* very light blue */
+	--bg-end: #e1f3ff;   /* subtle light blue */
+	--card-bg: rgba(255,255,255,0.92);  /* slightly translucent white card */
+	--accent: #0b69ff;   /* vivid accessible blue */
+	--muted: #6b7280;    /* muted text */
+	--text-on-bg: #06243a; /* dark slate for text on light bg */
+	--text-on-card: #032033; /* dark card text */
+	--input-bg: rgba(250,252,255,0.95);  /* light input bg with slight blue tint */
+	--radius: 10px;
+}
+
+html,body{height:100%;margin:0}
+body{
+	font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+	-webkit-font-smoothing:antialiased;
+	-moz-osx-font-smoothing:grayscale;
+	color:var(--text-on-bg);
+	background: linear-gradient(180deg,var(--bg-start),var(--bg-end));
+	font-size:16px;
+	line-height:1.6;
+	-webkit-font-smoothing:antialiased;
+}
+
+/* utility for readable headings */
+h1,h2,h3,h4{color:var(--text-on-card);font-weight:600}

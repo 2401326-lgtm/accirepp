@@ -1,0 +1,45 @@
+{
+  "name": "accirepp",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "build:gh-pages": "ng build --configuration production --base-href /accirepp/",
+    "deploy:gh-pages": "ng deploy --base-href=/accirepp/",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "server": "node src/app/register/server.js",
+    "init-db": "node scripts/init_db.js"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "^16.2.12",
+    "@angular/core": "^16.2.12",
+    "@angular/forms": "^16.2.12",
+    "@angular/platform-browser": "^16.2.12",
+    "@angular/platform-browser-dynamic": "^16.2.12",
+    "@angular/router": "^16.2.12",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "mysql2": "^3.18.2",
+    "rxjs": "^7.8.2",
+    "zone.js": "^0.13.3"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^16.2.16",
+    "@angular/cli": "^16.2.16",
+    "@angular/compiler-cli": "^16.2.0",
+    "angular-cli-ghpages": "^2.0.3",
+    "@types/jasmine": "~4.3.0",
+    "jasmine-core": "~4.6.0",
+    "karma": "~6.4.0",
+    "karma-chrome-launcher": "~3.2.0",
+    "karma-coverage": "~2.2.0",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "~2.1.0",
+    "puppeteer": "^24.37.3",
+    "typescript": "~5.1.3"
+  }
+}

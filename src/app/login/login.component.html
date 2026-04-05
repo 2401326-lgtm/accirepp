@@ -1,0 +1,67 @@
+<div class="container">
+  <div class="card">
+    <svg class="app-logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" role="img" aria-labelledby="logoTitle">
+      <title id="logoTitle">AcciReport — Accident Report System</title>
+      <defs>
+        <linearGradient id="premiumBlue" x1="0" x2="1">
+          <stop offset="0%" stop-color="#0b69ff"/>
+          <stop offset="100%" stop-color="#004aad"/>
+        </linearGradient>
+        <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+          <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.2"/>
+        </filter>
+      </defs>
+      <g transform="translate(40,25)">
+        <path d="M130 10 L250 60 L250 170 Q190 240 130 270 Q70 240 10 170 L10 60 Z"
+              fill="url(#premiumBlue)"
+              filter="url(#shadow)"
+              stroke="#ffffff"
+              stroke-width="3"
+              stroke-opacity="0.4"/>
+        <g transform="translate(130,85)">
+          <circle cx="0" cy="0" r="38" fill="#ffffff"/>
+          <rect x="-8" y="-22" width="16" height="44" fill="#e53935"/>
+          <rect x="-22" y="-8" width="44" height="16" fill="#e53935"/>
+        </g>
+        <g transform="translate(130,140)">
+          <rect x="-36" y="0" width="72" height="8" rx="4" fill="#ffffff" opacity="0.95"/>
+          <rect x="-36" y="14" width="56" height="8" rx="4" fill="#ffffff" opacity="0.9"/>
+          <rect x="-36" y="28" width="40" height="8" rx="4" fill="#ffffff" opacity="0.85"/>
+        </g>
+        <g transform="translate(20,10)">
+          <rect x="0" y="0" width="54" height="68" rx="6" fill="#ffffff" stroke="#cfd8dc"/>
+          <rect x="14" y="-10" width="26" height="12" rx="4" fill="#1976d2"/>
+        </g>
+        <line x1="8" y1="42" x2="34" y2="42" stroke="#90caf9" stroke-width="2" stroke-linecap="round"/>
+        <g transform="translate(200,6) rotate(-18) scale(1.45)">
+          <path d="M8 0 C3 0 0 3 0 8 C0 14 8 22 8 22 C8 22 16 14 16 8 C16 3 13 0 8 0 Z" fill="#ff5252"/>
+          <circle cx="8" cy="8" r="3.2" fill="#ffffff"/>
+        </g>
+        <!-- bandage removed -->
+      </g>
+      <g transform="translate(320,150)">
+        <text x="0" y="0" font-family="Montserrat, Poppins, Arial, sans-serif" font-weight="900" font-size="72" fill="#032033">AcciReport</text>
+        <text x="0" y="45" font-family="Inter, Arial, sans-serif" font-weight="600" font-size="35" fill="#546e7a">Accident Reporting System</text>
+      </g>
+    </svg>
+
+    <div class="portal-picker">
+      <span class="portal-label">Choose Portal</span>
+      <div class="portal-switcher">
+        <a class="portal-tab active" routerLink="/">User Portal</a>
+        <a class="portal-tab" routerLink="/admin-login">Admin Portal</a>
+      </div>
+    </div>
+
+    <h2>User Login</h2>
+
+    <form (ngSubmit)="login()">
+      <input type="text" [(ngModel)]="username" name="username" placeholder="Username" required>
+      <input type="password" [(ngModel)]="password" name="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+
+    <p>Don't have account? <a routerLink="/register">Register</a></p>
+  </div>
+</div>
+
