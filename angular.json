@@ -78,7 +78,10 @@
           "builder": "angular-cli-ghpages:deploy",
           "options": {
             "baseHref": "/accirepp/",
-            "browserTarget": "accirepp:build:production"
+            "browserTarget": "accirepp:build:production",
+            "repo": "https://github.com/2401326-lgtm/accirepp.git",
+            "name": "2401326-lgtm",
+            "email": "2401326-lgtm@users.noreply.github.com"
           }
         },
         "test": {

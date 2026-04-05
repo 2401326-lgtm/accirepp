@@ -6,7 +6,7 @@
     "start": "ng serve",
     "build": "ng build",
     "build:gh-pages": "ng build --configuration production --base-href /accirepp/",
-    "deploy:gh-pages": "ng deploy --base-href=/accirepp/",
+    "deploy:gh-pages": "ng deploy --base-href=/accirepp/ --repo=https://github.com/2401326-lgtm/accirepp.git --name=2401326-lgtm --email=2401326-lgtm@users.noreply.github.com",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
     "server": "node src/app/register/server.js",
